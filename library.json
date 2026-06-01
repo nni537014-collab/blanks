@@ -4,7 +4,7 @@
   "machineName": "H5P.Blanks",
   "majorVersion": 1,
   "minorVersion": 14,
-  "patchVersion": 37,
+  "patchVersion": 38,
   "runnable": 1,
   "license": "MIT",
   "author": "Joubel",
@@ -48,6 +48,11 @@
       "machineName": "H5P.TextUtilities",
       "majorVersion": 1,
       "minorVersion": 3
+    },
+    {
+      "machineName": "H5P.TTS",
+      "majorVersion": 1,
+      "minorVersion": 0
     }
   ],
   "editorDependencies": [
